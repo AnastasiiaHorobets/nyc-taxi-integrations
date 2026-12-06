@@ -1,4 +1,4 @@
-# NYC Taxi Integrations
+# NYC Taxi — Data Quality
 
 A Telegram bot that checks the quality of New York City Yellow Taxi trip data. It reads local Parquet files, runs Great Expectations checks, and sends a report for one month or all available months in a selected data layer.
 
