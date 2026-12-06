@@ -1,0 +1,17 @@
+[project]
+name = "nyc-taxi-integrations"
+version = "0.1.0"
+description = "NYC Taxi data quality validation with Great Expectations"
+requires-python = ">=3.11"
+dependencies = [
+    "great-expectations>=1.25.0",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "python-dotenv>=1.2.4",
+    "python-telegram-bot>=22.8",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+]
